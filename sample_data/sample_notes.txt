@@ -1,0 +1,4 @@
+NUML Islamabad - Parallel and Distributed Computing (BS Software Engineering)
+Group 11: Umair Ali Arif, Iqtedar Mehdi, Rafiah Abbasi
+Project 19: ChatNest - Campus Chat and File Sharing Application
+Sample lecture notes file used to test chunked upload, checksum validation, and resume.

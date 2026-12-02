@@ -1,0 +1,3 @@
+Monday: 09:00 PDC Lecture | 11:00 PDC Lab (OpenMP & MPI)
+Tuesday: 10:00 Software Engineering | 14:00 Group 11 Project Meeting
+Wednesday: 09:00 Distributed Systems | 13:00 ChatNest Testing
