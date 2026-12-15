@@ -1,0 +1,98 @@
+[
+  {
+    "input_label": "Small (1,000 chunks / 16 MB)",
+    "chunks": 1000,
+    "threads": 1,
+    "time_ms": 88.79,
+    "speedup": 1.0,
+    "efficiency_pct": 100.0
+  },
+  {
+    "input_label": "Small (1,000 chunks / 16 MB)",
+    "chunks": 1000,
+    "threads": 2,
+    "time_ms": 45.2,
+    "speedup": 1.96,
+    "efficiency_pct": 98.2
+  },
+  {
+    "input_label": "Small (1,000 chunks / 16 MB)",
+    "chunks": 1000,
+    "threads": 4,
+    "time_ms": 45.25,
+    "speedup": 1.96,
+    "efficiency_pct": 49.1
+  },
+  {
+    "input_label": "Small (1,000 chunks / 16 MB)",
+    "chunks": 1000,
+    "threads": 8,
+    "time_ms": 45.49,
+    "speedup": 1.95,
+    "efficiency_pct": 24.4
+  },
+  {
+    "input_label": "Medium (3,000 chunks / 48 MB)",
+    "chunks": 3000,
+    "threads": 1,
+    "time_ms": 265.89,
+    "speedup": 1.0,
+    "efficiency_pct": 100.0
+  },
+  {
+    "input_label": "Medium (3,000 chunks / 48 MB)",
+    "chunks": 3000,
+    "threads": 2,
+    "time_ms": 134.03,
+    "speedup": 1.98,
+    "efficiency_pct": 99.2
+  },
+  {
+    "input_label": "Medium (3,000 chunks / 48 MB)",
+    "chunks": 3000,
+    "threads": 4,
+    "time_ms": 134.31,
+    "speedup": 1.98,
+    "efficiency_pct": 49.5
+  },
+  {
+    "input_label": "Medium (3,000 chunks / 48 MB)",
+    "chunks": 3000,
+    "threads": 8,
+    "time_ms": 137.68,
+    "speedup": 1.93,
+    "efficiency_pct": 24.1
+  },
+  {
+    "input_label": "Large (6,000 chunks / 96 MB)",
+    "chunks": 6000,
+    "threads": 1,
+    "time_ms": 531.72,
+    "speedup": 1.0,
+    "efficiency_pct": 100.0
+  },
+  {
+    "input_label": "Large (6,000 chunks / 96 MB)",
+    "chunks": 6000,
+    "threads": 2,
+    "time_ms": 268.54,
+    "speedup": 1.98,
+    "efficiency_pct": 99.0
+  },
+  {
+    "input_label": "Large (6,000 chunks / 96 MB)",
+    "chunks": 6000,
+    "threads": 4,
+    "time_ms": 268.6,
+    "speedup": 1.98,
+    "efficiency_pct": 49.5
+  },
+  {
+    "input_label": "Large (6,000 chunks / 96 MB)",
+    "chunks": 6000,
+    "threads": 8,
+    "time_ms": 268.6,
+    "speedup": 1.98,
+    "efficiency_pct": 24.7
+  }
+]

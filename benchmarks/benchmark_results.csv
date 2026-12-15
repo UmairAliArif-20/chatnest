@@ -1,0 +1,13 @@
+input_label,chunks,threads,time_ms,speedup,efficiency_pct
+"Small (1,000 chunks / 16 MB)",1000,1,88.79,1.0,100.0
+"Small (1,000 chunks / 16 MB)",1000,2,45.2,1.96,98.2
+"Small (1,000 chunks / 16 MB)",1000,4,45.25,1.96,49.1
+"Small (1,000 chunks / 16 MB)",1000,8,45.49,1.95,24.4
+"Medium (3,000 chunks / 48 MB)",3000,1,265.89,1.0,100.0
+"Medium (3,000 chunks / 48 MB)",3000,2,134.03,1.98,99.2
+"Medium (3,000 chunks / 48 MB)",3000,4,134.31,1.98,49.5
+"Medium (3,000 chunks / 48 MB)",3000,8,137.68,1.93,24.1
+"Large (6,000 chunks / 96 MB)",6000,1,531.72,1.0,100.0
+"Large (6,000 chunks / 96 MB)",6000,2,268.54,1.98,99.0
+"Large (6,000 chunks / 96 MB)",6000,4,268.6,1.98,49.5
+"Large (6,000 chunks / 96 MB)",6000,8,268.6,1.98,24.7
