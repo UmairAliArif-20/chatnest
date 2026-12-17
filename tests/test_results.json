@@ -1,0 +1,72 @@
+[
+  {
+    "id": "TC-01",
+    "category": "Unit",
+    "name": "FNV-1a Checksum Determinism",
+    "status": "PASS",
+    "detail": "hash=dab38a47"
+  },
+  {
+    "id": "TC-02",
+    "category": "Integration",
+    "name": "Signup and Login",
+    "status": "PASS",
+    "detail": "OK Signed up | OK Logged in as umair (worker thread 6)"
+  },
+  {
+    "id": "TC-03",
+    "category": "Integration",
+    "name": "Room Messaging & History",
+    "status": "PASS",
+    "detail": "history contains message (OK Message sent)"
+  },
+  {
+    "id": "TC-04",
+    "category": "Integration",
+    "name": "Online List & Private Messages",
+    "status": "PASS",
+    "detail": "online='ONLINE iqtedar umair', pm='OK PM sent'"
+  },
+  {
+    "id": "TC-05",
+    "category": "Integration",
+    "name": "Chunked File Resume After Disconnect",
+    "status": "PASS",
+    "detail": "resumed at chunk 1, verified exact 48-byte reassembly"
+  },
+  {
+    "id": "TC-06",
+    "category": "Equivalence",
+    "name": "Serial vs Parallel Output Match",
+    "status": "PASS",
+    "detail": "history and uploaded file match byte-for-byte"
+  },
+  {
+    "id": "TC-07",
+    "category": "Edge Case",
+    "name": "Auth & Duplicate Input Validation",
+    "status": "PASS",
+    "detail": "ERR Please login first | ERR User already exists | ERR Invalid credentials"
+  },
+  {
+    "id": "TC-08",
+    "category": "Edge Case",
+    "name": "Corrupted Checksum & Invalid Command",
+    "status": "PASS",
+    "detail": "ERR Checksum mismatch | ERR Unknown command"
+  },
+  {
+    "id": "TC-09",
+    "category": "Edge Case",
+    "name": "Non-Blocking Broadcast Under Slow Client",
+    "status": "PASS",
+    "detail": "30 broadcasts completed in 0.9 ms without stalling"
+  },
+  {
+    "id": "TC-10",
+    "category": "Integration",
+    "name": "Web Client HTTP-to-Socket Bridge",
+    "status": "PASS",
+    "detail": "OK Logged in as rafiah (worker thread 2)"
+  }
+]

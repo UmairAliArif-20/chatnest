@@ -70,7 +70,7 @@ def main():
 
     # Start parallel server (4 OpenMP threads) and serial server
     par_proc = subprocess.Popen(
-        [str(ROOT / "engine/chatnest_server"), "19090", "4", str(d_par)],
+        [str(ROOT / "engine/chatnest_server"), "19090", "8", str(d_par)],
         stdout=subprocess.PIPE, stderr=subprocess.PIPE
     )
     ser_proc = subprocess.Popen(

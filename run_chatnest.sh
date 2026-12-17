@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -e
-THREADS=${1:-4}
+THREADS=${1:-8}
 make
 ./engine/chatnest_server 9090 "$THREADS" data &
 SERVER_PID=$!
