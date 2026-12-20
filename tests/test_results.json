@@ -11,7 +11,7 @@
     "category": "Integration",
     "name": "Signup and Login",
     "status": "PASS",
-    "detail": "OK Signed up | OK Logged in as umair (worker thread 6)"
+    "detail": "OK Signed up | OK Logged in as umair (worker thread 3)"
   },
   {
     "id": "TC-03",
@@ -60,13 +60,13 @@
     "category": "Edge Case",
     "name": "Non-Blocking Broadcast Under Slow Client",
     "status": "PASS",
-    "detail": "30 broadcasts completed in 0.9 ms without stalling"
+    "detail": "30 broadcasts completed in 7.6 ms without stalling"
   },
   {
     "id": "TC-10",
     "category": "Integration",
     "name": "Web Client HTTP-to-Socket Bridge",
     "status": "PASS",
-    "detail": "OK Logged in as rafiah (worker thread 2)"
+    "detail": "OK Logged in as rafiah (worker thread 3)"
   }
 ]
